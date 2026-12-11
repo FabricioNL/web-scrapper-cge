@@ -3022,3 +3022,5 @@ Dados inseridos para a subprefeitura Cidade Tiradentes.
 Dados inseridos para a subprefeitura Guaianases.
 Dados inseridos para a subprefeitura São Miguel Paulista.
 Dados inseridos para a subprefeitura Campo Limpo.
+Buscando dados para a data 10/12/2026.
+Nao ha registros de alagamentos para a data 10/12/2026.
