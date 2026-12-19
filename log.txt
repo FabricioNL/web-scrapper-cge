@@ -3148,3 +3148,6 @@ Dados inseridos para a subprefeitura Pirituba/Jaraguá.
 Dados inseridos para a subprefeitura Lapa.
 Dados inseridos para a subprefeitura Lapa.
 Dados inseridos para a subprefeitura Lapa.
+Buscando dados para a data 18/12/2026.
+Dados inseridos para a subprefeitura Sé.
+Dados inseridos para a subprefeitura Lapa.
