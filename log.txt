@@ -3157,3 +3157,23 @@ Buscando dados para a data 20/12/2026.
 Nao ha registros de alagamentos para a data 20/12/2026.
 Buscando dados para a data 21/12/2026.
 Nao ha registros de alagamentos para a data 21/12/2026.
+Buscando dados para a data 22/12/2026.
+Dados inseridos para a subprefeitura Sé.
+Dados inseridos para a subprefeitura Sé.
+Dados inseridos para a subprefeitura Sé.
+Dados inseridos para a subprefeitura Butantã.
+Dados inseridos para a subprefeitura Lapa.
+Dados inseridos para a subprefeitura Pinheiros.
+Dados inseridos para a subprefeitura Pinheiros.
+Dados inseridos para a subprefeitura Aricanduva/ Vila Formosa.
+Dados inseridos para a subprefeitura Aricanduva/ Vila Formosa.
+Dados inseridos para a subprefeitura Aricanduva/ Vila Formosa.
+Dados inseridos para a subprefeitura Aricanduva/ Vila Formosa.
+Dados inseridos para a subprefeitura Aricanduva/ Vila Formosa.
+Dados inseridos para a subprefeitura Aricanduva/ Vila Formosa.
+Dados inseridos para a subprefeitura Itaquera.
+Dados inseridos para a subprefeitura Mooca.
+Dados inseridos para a subprefeitura Ipiranga.
+Dados inseridos para a subprefeitura Vila Mariana.
+Dados inseridos para a subprefeitura Vila Mariana.
+Dados inseridos para a subprefeitura Vila Mariana.
