@@ -3179,3 +3179,5 @@ Dados inseridos para a subprefeitura Vila Mariana.
 Dados inseridos para a subprefeitura Vila Mariana.
 Buscando dados para a data 23/12/2026.
 Nao ha registros de alagamentos para a data 23/12/2026.
+Buscando dados para a data 24/12/2026.
+Nao ha registros de alagamentos para a data 24/12/2026.
